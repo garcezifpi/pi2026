@@ -98,9 +98,3 @@ O desenvolvimento da plataforma apoia-se nas diretrizes públicas e literaturas 
 - **Caderneta de Saúde da Pessoa Idosa (Ministério da Saúde)**: Parâmetros para acompanhamento integral da saúde do idoso.
 - **Web Content Accessibility Guidelines (WCAG 2.1 AAA - W3C)**: Normas internacionais de acessibilidade digital e legibilidade visual.
 - **Estudos Acadêmicos de Usabilidade em mHealth**: Diretrizes para redução da carga cognitiva, prevenção de quedas no lar, gestão da polifarmácia e ergonomia de interfaces adaptativas.
-
----
-
-## 📄 Licença
-
-Este projeto é disponibilizado sob a **Licença MIT**. Para mais detalhes, consulte o arquivo de licença no repositório.
