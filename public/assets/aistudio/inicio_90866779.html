@@ -1,0 +1,328 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Início — Saúde Mais 60</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent-yellow': '#FACC15',
+        'on-accent-yellow': '#0F172A',
+        'slate-header': '#1E293B',
+        'on-slate-header': '#FFFFFF',
+        'light-primary': '#0F172A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1E293B',
+        'light-on-primary-container': '#F8FAFC',
+        'light-secondary': '#00513A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D1FAE5',
+        'light-on-secondary-container': '#003827',
+        'light-tertiary': '#854D0E',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FEF08A',
+        'light-on-tertiary-container': '#0F172A',
+        'light-error': '#991B1B',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#7F1D1D',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#F8FAFC',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F9',
+        'light-surface-container': '#E2E8F0',
+        'light-surface-container-high': '#CBD5E1',
+        'light-surface-container-highest': '#94A3B8',
+        'light-on-surface': '#0F172A',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#334155',
+        'light-outline': '#475569',
+        'light-outline-variant': '#94A3B8',
+        'light-inverse-surface': '#1E293B',
+        'light-inverse-on-surface': '#F8FAFC',
+        'light-inverse-primary': '#BCC7DE',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#BCC7DE',
+        'dark-on-primary': '#0F172A',
+        'dark-primary-container': '#1E293B',
+        'dark-on-primary-container': '#F8FAFC',
+        'dark-secondary': '#7BD8B1',
+        'dark-on-secondary': '#003827',
+        'dark-secondary-container': '#00513A',
+        'dark-on-secondary-container': '#D1FAE5',
+        'dark-tertiary': '#FACC15',
+        'dark-on-tertiary': '#0F172A',
+        'dark-tertiary-container': '#472A00',
+        'dark-on-tertiary-container': '#FEF08A',
+        'dark-error': '#FCA5A5',
+        'dark-on-error': '#450A0A',
+        'dark-error-container': '#7F1D1D',
+        'dark-on-error-container': '#FEE2E2',
+        'dark-background': '#0F172A',
+        'dark-on-background': '#F8FAFC',
+        'dark-surface': '#0F172A',
+        'dark-surface-dim': '#0F172A',
+        'dark-surface-bright': '#334155',
+        'dark-surface-container-lowest': '#091426',
+        'dark-surface-container-low': '#1E293B',
+        'dark-surface-container': '#1E293B',
+        'dark-surface-container-high': '#334155',
+        'dark-surface-container-highest': '#475569',
+        'dark-on-surface': '#F8FAFC',
+        'dark-surface-variant': '#334155',
+        'dark-on-surface-variant': '#E2E8F0',
+        'dark-outline': '#94A3B8',
+        'dark-outline-variant': '#475569',
+        'dark-inverse-surface': '#F8FAFC',
+        'dark-inverse-on-surface': '#0F172A',
+        'dark-inverse-primary': '#1E293B',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Atkinson Hyperlegible"', 'sans-serif'],
+        'headline': ['"Atkinson Hyperlegible"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Sono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['20px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['18px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'linear',
+        'surface-enter': 'linear',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;family=Poppins:wght@400;600;700&amp;family=Sono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- Top Header (Dark Slate Blue) -->
+  <header class="bg-slate-header text-on-slate-header px-page-margin pt-gutter-lg pb-gutter-lg flex flex-col gap-gutter-md">
+    <div class="flex flex-col gap-gutter-xs text-left">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <span class="font-label text-label-md text-accent-yellow" data-design-text-token="label-md">Saúde Mais 60</span>
+        <div class="flex items-center gap-gutter-sm text-on-slate-header">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">battery_full</span>
+          <span class="font-mono text-label-md tabular-nums" data-design-text-token="label-md">85%</span>
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">wifi</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">Conectado</span>
+        </div>
+      </div>
+      <h1 class="font-display text-display-lg-mobile text-on-slate-header text-left" data-design-text-token="display-lg-mobile">Olá, Maria</h1>
+      <p class="font-body text-body-md text-on-slate-header text-left" data-design-text-token="body-md">Segunda-feira, 14 de dezembro</p>
+    </div>
+
+    <!-- Prominent Voice Command Button -->
+    <!-- COMPONENT: button-with-icon -->
+    <button id="voice-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="toggleVoiceHelp()" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[56px] px-gutter-lg py-gutter-md rounded bg-accent-yellow text-on-accent-yellow border-2 border-accent-yellow font-label text-label-lg focus-visible:outline focus-visible:outline-4 focus-visible:outline-on-slate-header">
+      <span class="material-symbols-outlined text-headline-md" aria-hidden="true">mic</span>
+      <span id="voice-btn-label" data-design-text-token="label-lg">Ajuda por Voz</span>
+    </button>
+
+    <div id="voice-feedback" hidden class="bg-light-surface-container-lowest text-light-on-surface border-2 border-accent-yellow rounded p-gutter-md text-left">
+      <p class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Ouvindo você agora...</p>
+      <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Diga: &#34;Qual é o meu próximo remédio?&#34; ou &#34;Ler dicas do dia&#34;.</p>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 px-page-margin py-gutter-lg pb-28 flex flex-col gap-gutter-lg">
+
+    <!-- Top Section: Stories de Saúde ("Dicas do Dia") -->
+    <section aria-labelledby="dicas-heading" class="flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <h2 id="dicas-heading" class="font-headline text-headline-md text-light-on-surface text-left" data-design-text-token="headline-md">Dicas do Dia</h2>
+        <a href="../stories-saude/StoriesDeSaude.html" class="inline-flex items-center gap-gutter-xs min-h-[56px] px-gutter-md rounded border-2 border-light-primary bg-light-surface-container-lowest text-light-primary font-label text-label-md">
+          <span data-design-text-token="label-md">Ver todas</span>
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-2 gap-gutter-md">
+        <a href="../stories-saude/StoriesDeSaude.html" class="relative rounded-md overflow-hidden border-2 border-light-primary bg-light-primary-container flex flex-col justify-end min-h-[168px] text-left focus-visible:outline focus-visible:outline-4 focus-visible:outline-accent-yellow">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA4yY9Tfx-CX03wDYknvv1G0W-V1SSj0MS4aFKfCxBEsqH-Ia_bzesrzFeN9O1UiwUMy2zVX9kYlriBAQvW9rYgwEBWlhOgjELBu76bAngVovzrtuA1nP_6LM1Dc3y07SWXAKQ3n6XhmCQ1l_v6gUq1e4liPeB21xHgweXJs1jQ3TmtPL8mGQGzUZjDn-6AEEHOb8MYk5QoxEgNweqWVl0WuhqvkaAAgM-QbwXojQzTmBYb8h8xMg" alt="Copo de água fresca sobre a mesa" class="w-full h-24 object-cover">
+          <div class="bg-light-primary p-gutter-sm flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-accent-yellow" data-design-text-token="label-md">Hidratação</span>
+            <p class="font-label text-label-md text-light-on-primary text-left" data-design-text-token="label-md">Beba água aos poucos</p>
+          </div>
+        </a>
+
+        <a href="../stories-saude/StoriesDeSaude.html" class="relative rounded-md overflow-hidden border-2 border-light-primary bg-light-primary-container flex flex-col justify-end min-h-[168px] text-left focus-visible:outline focus-visible:outline-4 focus-visible:outline-accent-yellow">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCJn1sMHqQNPootNXTlcF4c4kzbU32hJh4F2mOwIfwAQhYoqBKArBgyjBI_hJOGohTdmxM6LIVQFzX2q4Ggm8KH8Ajq1BwTfu46k-aLcOifQRvBJ1AQObP6TCL8VD0T2ZNHYyIhk1odi_I4RdLKwf3sP6J8uflOIfQe44RT9bkrGbNzdGqr2qg5X1xLtPzd8rn2Du32MbrSBbsBh3_UPHgHlYI9UrLlWpCx9LQemtm-exMiN-E" alt="Caminhada segura em praça plana" class="w-full h-24 object-cover">
+          <div class="bg-light-primary p-gutter-sm flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-accent-yellow" data-design-text-token="label-md">Segurança</span>
+            <p class="font-label text-label-md text-light-on-primary text-left" data-design-text-token="label-md">Caminhe com firmeza</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Primary Action Cards (Vertical Stack Layout) -->
+    <section aria-label="Ações principais" class="flex flex-col gap-gutter-lg">
+
+      <!-- Card 1: Lembrete de Remédios -->
+      <!-- COMPONENT: card-action -->
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="w-full bg-light-surface-container-lowest border-2 border-light-primary rounded-md p-gutter-lg flex flex-col gap-gutter-md text-left">
+        <header class="flex items-start justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs text-left">
+            <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">Lembrete de Remédios</span>
+            <h3 class="font-headline text-headline-md text-light-on-surface text-left" data-design-text-token="headline-md">Losartana 50mg - 08:00</h3>
+          </div>
+          <span class="material-symbols-outlined text-headline-lg text-light-primary" aria-hidden="true">medication</span>
+        </header>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <p class="font-body text-body-md text-light-on-surface-variant text-left" data-design-text-token="body-md">1 comprimido branco • Tomar com água</p>
+        </div>
+
+        <footer class="flex flex-col gap-gutter-sm">
+          <!-- COMPONENT: button-primary -->
+          <button id="confirm-med-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="confirmNextMed()" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[56px] px-gutter-lg py-gutter-md rounded bg-light-secondary text-light-on-secondary border-2 border-light-secondary font-label text-label-lg focus-visible:outline focus-visible:outline-4 focus-visible:outline-accent-yellow">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">check_circle</span>
+            <span id="confirm-med-label" data-design-text-token="label-lg">Confirmar Tomado</span>
+          </button>
+
+          <a href="../lembrete-remedios/LembreteDeRemedios.html" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[56px] px-gutter-lg py-gutter-md rounded bg-light-surface-container-lowest text-light-primary border-2 border-light-primary font-label text-label-lg">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">schedule</span>
+            <span data-design-text-token="label-lg">Ver Todos os Remédios</span>
+          </a>
+        </footer>
+      </article>
+
+      <!-- Card 2: Próxima Consulta -->
+      <!-- COMPONENT: card-action -->
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="w-full bg-light-surface-container-lowest border-2 border-light-outline rounded-md p-gutter-lg flex flex-col gap-gutter-md text-left">
+        <header class="flex items-start justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs text-left">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Próxima Consulta</span>
+            <h3 class="font-headline text-headline-md text-light-on-surface text-left" data-design-text-token="headline-md">Dr. Carlos - Cardiologia</h3>
+          </div>
+          <span class="material-symbols-outlined text-headline-lg text-light-primary" aria-hidden="true">calendar_month</span>
+        </header>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <p class="font-body text-body-lg text-light-on-surface text-left" data-design-text-token="body-lg">Amanhã às 14h</p>
+          <p class="font-body text-body-md text-light-on-surface-variant text-left" data-design-text-token="body-md">Local com rampa e elevador</p>
+        </div>
+
+        <footer>
+          <a href="../agenda-consultas/AgendaDeConsultas.html" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[56px] px-gutter-lg py-gutter-md rounded bg-light-primary text-light-on-primary border-2 border-light-primary font-label text-label-lg">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">event_note</span>
+            <span data-design-text-token="label-lg">Abrir Agenda de Consultas</span>
+          </a>
+        </footer>
+      </article>
+
+      <!-- Card 3: Lugares Acessíveis -->
+      <!-- COMPONENT: card-interactive -->
+      <a href="../lugares-acessiveis/LugaresAcessiveis.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="w-full bg-light-surface-container-lowest border-2 border-light-primary rounded-md p-gutter-lg flex items-center justify-between gap-gutter-md text-left focus-visible:outline focus-visible:outline-4 focus-visible:outline-accent-yellow">
+        <div class="flex items-start gap-gutter-md">
+          <span class="material-symbols-outlined text-headline-lg text-light-secondary" aria-hidden="true">accessible</span>
+          <div class="flex flex-col gap-gutter-xs text-left">
+            <h3 class="font-headline text-headline-sm text-light-on-surface text-left" data-design-text-token="headline-sm">Lugares Acessíveis</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant text-left" data-design-text-token="body-md">Praças, farmácias e postos próximos de você</p>
+          </div>
+        </div>
+        <span class="material-symbols-outlined text-headline-lg text-light-primary" aria-hidden="true">chevron_right</span>
+      </a>
+
+    </section>
+  </main>
+
+  <!-- Fixed Bottom Navigation Bar -->
+  <nav aria-label="Navegação principal" class="fixed bottom-0 left-0 right-0 z-20 bg-slate-header text-on-slate-header border-t-2 border-light-primary grid grid-cols-4">
+    <a href="../dashboard/DashboardPrincipal.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs min-h-[68px] py-gutter-sm bg-accent-yellow text-on-accent-yellow">
+      <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+      <span class="font-label text-label-md" data-design-text-token="label-md">Início</span>
+    </a>
+    <a href="../lembrete-remedios/LembreteDeRemedios.html" class="flex flex-col items-center justify-center gap-gutter-xs min-h-[68px] py-gutter-sm text-on-slate-header">
+      <span class="material-symbols-outlined text-headline-md" aria-hidden="true">medication</span>
+      <span class="font-label text-label-md" data-design-text-token="label-md">Remédios</span>
+    </a>
+    <a href="../agenda-consultas/AgendaDeConsultas.html" class="flex flex-col items-center justify-center gap-gutter-xs min-h-[68px] py-gutter-sm text-on-slate-header">
+      <span class="material-symbols-outlined text-headline-md" aria-hidden="true">calendar_month</span>
+      <span class="font-label text-label-md" data-design-text-token="label-md">Consultas</span>
+    </a>
+    <a href="../lugares-acessiveis/LugaresAcessiveis.html" class="flex flex-col items-center justify-center gap-gutter-xs min-h-[68px] py-gutter-sm text-on-slate-header">
+      <span class="material-symbols-outlined text-headline-md" aria-hidden="true">place</span>
+      <span class="font-label text-label-md" data-design-text-token="label-md">Lugares</span>
+    </a>
+  </nav>
+
+  <script>
+    function toggleVoiceHelp() {
+      var feedback = document.getElementById('voice-feedback');
+      var label = document.getElementById('voice-btn-label');
+      var isHidden = feedback.hasAttribute('hidden');
+      if (isHidden) {
+        feedback.removeAttribute('hidden');
+        label.textContent = 'Parar Ajuda por Voz';
+      } else {
+        feedback.setAttribute('hidden', '');
+        label.textContent = 'Ajuda por Voz';
+      }
+    }
+
+    function confirmNextMed() {
+      var btn = document.getElementById('confirm-med-btn');
+      var label = document.getElementById('confirm-med-label');
+      label.textContent = 'Tomado às 08:00 (Confirmado)';
+      btn.classList.remove('bg-light-secondary', 'text-light-on-secondary');
+      btn.classList.add('bg-light-secondary-container', 'text-light-on-secondary-container');
+    }
+  </script>
+
+
+</body></html>

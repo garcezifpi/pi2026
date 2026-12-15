@@ -1,0 +1,303 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dicas de Saúde — Saúde Mais 60</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent-yellow': '#FACC15',
+        'on-accent-yellow': '#0F172A',
+        'slate-header': '#1E293B',
+        'on-slate-header': '#FFFFFF',
+        'light-primary': '#0F172A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1E293B',
+        'light-on-primary-container': '#F8FAFC',
+        'light-secondary': '#00513A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D1FAE5',
+        'light-on-secondary-container': '#003827',
+        'light-tertiary': '#854D0E',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FEF08A',
+        'light-on-tertiary-container': '#0F172A',
+        'light-error': '#991B1B',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#7F1D1D',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#F8FAFC',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F9',
+        'light-surface-container': '#E2E8F0',
+        'light-surface-container-high': '#CBD5E1',
+        'light-surface-container-highest': '#94A3B8',
+        'light-on-surface': '#0F172A',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#334155',
+        'light-outline': '#475569',
+        'light-outline-variant': '#94A3B8',
+        'light-inverse-surface': '#1E293B',
+        'light-inverse-on-surface': '#F8FAFC',
+        'light-inverse-primary': '#BCC7DE',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#BCC7DE',
+        'dark-on-primary': '#0F172A',
+        'dark-primary-container': '#1E293B',
+        'dark-on-primary-container': '#F8FAFC',
+        'dark-secondary': '#7BD8B1',
+        'dark-on-secondary': '#003827',
+        'dark-secondary-container': '#00513A',
+        'dark-on-secondary-container': '#D1FAE5',
+        'dark-tertiary': '#FACC15',
+        'dark-on-tertiary': '#0F172A',
+        'dark-tertiary-container': '#472A00',
+        'dark-on-tertiary-container': '#FEF08A',
+        'dark-error': '#FCA5A5',
+        'dark-on-error': '#450A0A',
+        'dark-error-container': '#7F1D1D',
+        'dark-on-error-container': '#FEE2E2',
+        'dark-background': '#0F172A',
+        'dark-on-background': '#F8FAFC',
+        'dark-surface': '#0F172A',
+        'dark-surface-dim': '#0F172A',
+        'dark-surface-bright': '#334155',
+        'dark-surface-container-lowest': '#091426',
+        'dark-surface-container-low': '#1E293B',
+        'dark-surface-container': '#1E293B',
+        'dark-surface-container-high': '#334155',
+        'dark-surface-container-highest': '#475569',
+        'dark-on-surface': '#F8FAFC',
+        'dark-surface-variant': '#334155',
+        'dark-on-surface-variant': '#E2E8F0',
+        'dark-outline': '#94A3B8',
+        'dark-outline-variant': '#475569',
+        'dark-inverse-surface': '#F8FAFC',
+        'dark-inverse-on-surface': '#0F172A',
+        'dark-inverse-primary': '#1E293B',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Atkinson Hyperlegible"', 'sans-serif'],
+        'headline': ['"Atkinson Hyperlegible"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Sono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['20px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['18px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'linear',
+        'surface-enter': 'linear',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;family=Poppins:wght@400;600;700&amp;family=Sono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- Contextual Top Bar (Task Flow: Back Button + Step Indicator) -->
+  <header class="bg-slate-header text-on-slate-header px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+    <a href="../dashboard/DashboardPrincipal.html" class="inline-flex items-center gap-gutter-xs min-h-[56px] px-gutter-md rounded bg-light-surface-container-lowest text-light-primary border-2 border-light-primary font-label text-label-lg">
+      <span class="material-symbols-outlined text-headline-md" aria-hidden="true">arrow_back</span>
+      <span data-design-text-token="label-lg">Voltar</span>
+    </a>
+    <span id="story-counter" class="font-mono text-title-lg text-accent-yellow tabular-nums" data-design-text-token="title-lg">Dica 1 de 3</span>
+  </header>
+
+  <!-- Full-Screen Health Tip Card -->
+  <main class="flex-1 px-page-margin py-gutter-lg flex flex-col justify-between gap-gutter-lg">
+
+    <!-- Story 1: Hidratação -->
+    <article id="story-1" class="flex-1 bg-light-surface-container-lowest border-2 border-light-primary rounded-md p-gutter-lg flex flex-col gap-gutter-md text-left">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <span class="px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container border border-light-secondary font-label text-label-md" data-design-text-token="label-md">Hidratação</span>
+
+        <!-- Top-Right Text-to-Speech Button -->
+        <button id="tts-btn-1" type="button" onclick="toggleReadAloud(&#39;tts-btn-1&#39;, &#39;tts-lbl-1&#39;)" class="inline-flex items-center gap-gutter-xs min-h-[56px] px-gutter-md rounded bg-accent-yellow text-on-accent-yellow border-2 border-light-primary font-label text-label-md">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">volume_up</span>
+          <span id="tts-lbl-1" data-design-text-token="label-md">Ouvir Texto</span>
+        </button>
+      </div>
+
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrA4yY9Tfx-CX03wDYknvv1G0W-V1SSj0MS4aFKfCxBEsqH-Ia_bzesrzFeN9O1UiwUMy2zVX9kYlriBAQvW9rYgwEBWlhOgjELBu76bAngVovzrtuA1nP_6LM1Dc3y07SWXAKQ3n6XhmCQ1l_v6gUq1e4liPeB21xHgweXJs1jQ3TmtPL8mGQGzUZjDn-6AEEHOb8MYk5QoxEgNweqWVl0WuhqvkaAAgM-QbwXojQzTmBYb8h8xMg" alt="Copo de água fresca sobre a mesa" class="w-full h-48 object-cover rounded border border-light-outline-variant">
+
+      <h1 class="font-display text-display-lg-mobile text-light-on-surface text-left" data-design-text-token="display-lg-mobile">Beba água aos poucos durante o dia</h1>
+
+      <p class="font-body text-body-lg text-light-on-surface text-left max-w-prose" data-design-text-token="body-lg">
+        Com o passar dos anos, sentimos menos sede. Deixe uma garrafa ou copo por perto e tome pequenos goles a cada hora, mesmo sem sede.
+      </p>
+
+      <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-md flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">tips_and_updates</span>
+        <p class="font-body text-body-md text-light-on-surface text-left" data-design-text-token="body-md">Dica: Um copo após cada refeição ajuda a manter a rotina.</p>
+      </div>
+    </article>
+
+    <!-- Story 2: Prevenção de Quedas -->
+    <article id="story-2" hidden class="flex-1 bg-light-surface-container-lowest border-2 border-light-primary rounded-md p-gutter-lg flex flex-col gap-gutter-md text-left">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <span class="px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container border border-light-secondary font-label text-label-md" data-design-text-token="label-md">Prevenção de Quedas</span>
+
+        <button id="tts-btn-2" type="button" onclick="toggleReadAloud(&#39;tts-btn-2&#39;, &#39;tts-lbl-2&#39;)" class="inline-flex items-center gap-gutter-xs min-h-[56px] px-gutter-md rounded bg-accent-yellow text-on-accent-yellow border-2 border-light-primary font-label text-label-md">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">volume_up</span>
+          <span id="tts-lbl-2" data-design-text-token="label-md">Ouvir Texto</span>
+        </button>
+      </div>
+
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrCJn1sMHqQNPootNXTlcF4c4kzbU32hJh4F2mOwIfwAQhYoqBKArBgyjBI_hJOGohTdmxM6LIVQFzX2q4Ggm8KH8Ajq1BwTfu46k-aLcOifQRvBJ1AQObP6TCL8VD0T2ZNHYyIhk1odi_I4RdLKwf3sP6J8uflOIfQe44RT9bkrGbNzdGqr2qg5X1xLtPzd8rn2Du32MbrSBbsBh3_UPHgHlYI9UrLlWpCx9LQemtm-exMiN-E" alt="Caminhada segura em praça plana" class="w-full h-48 object-cover rounded border border-light-outline-variant">
+
+      <h1 class="font-display text-display-lg-mobile text-light-on-surface text-left" data-design-text-token="display-lg-mobile">Caminhe com sapatos fechados e firmes</h1>
+
+      <p class="font-body text-body-lg text-light-on-surface text-left max-w-prose" data-design-text-token="body-lg">
+        Evite chinelos soltos dentro de casa. Prefira calçados com solado antiderrapante e retire tapetes que escorregam no corredor ou no banheiro.
+      </p>
+
+      <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-md flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">tips_and_updates</span>
+        <p class="font-body text-body-md text-light-on-surface text-left" data-design-text-token="body-md">Dica: Acenda a luz antes de levantar durante a noite.</p>
+      </div>
+    </article>
+
+    <!-- Story 3: Exercícios de Memória -->
+    <article id="story-3" hidden class="flex-1 bg-light-surface-container-lowest border-2 border-light-primary rounded-md p-gutter-lg flex flex-col gap-gutter-md text-left">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <span class="px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container border border-light-secondary font-label text-label-md" data-design-text-token="label-md">Mente Ativa</span>
+
+        <button id="tts-btn-3" type="button" onclick="toggleReadAloud(&#39;tts-btn-3&#39;, &#39;tts-lbl-3&#39;)" class="inline-flex items-center gap-gutter-xs min-h-[56px] px-gutter-md rounded bg-accent-yellow text-on-accent-yellow border-2 border-light-primary font-label text-label-md">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">volume_up</span>
+          <span id="tts-lbl-3" data-design-text-token="label-md">Ouvir Texto</span>
+        </button>
+      </div>
+
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrC_pMbZQ8YS0UQM9smCmOh-T7NqzY5vri4uE3WVFOcvMN8CU98T-smX9N2Y47wm4GqZEVihqUvONgDHOzn3Jhv9USzdneRVGQYcVK37wyOmFE6p0zFP33gXKzI9m78QfWlWwcUwijw3J4lE6JN6pM5u4KSVSsUhqcT0_lGBuYm9JYnE3KS4ZOpwHeZnNwzJVNZfpPdUjVbFcNuZuETw6hi9LfbH_wwo38sTug4ns5PVSK2T7A" alt="Palavras cruzadas e chá na mesa" class="w-full h-48 object-cover rounded border border-light-outline-variant">
+
+      <h1 class="font-display text-display-lg-mobile text-light-on-surface text-left" data-design-text-token="display-lg-mobile">Exercite a memória por 15 minutos</h1>
+
+      <p class="font-body text-body-lg text-light-on-surface text-left max-w-prose" data-design-text-token="body-lg">
+        Fazer palavras cruzadas, ler um capítulo de livro ou conversar com amigos ajuda a manter o cérebro ágil e melhora o humor do dia.
+      </p>
+
+      <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-md flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">tips_and_updates</span>
+        <p class="font-body text-body-md text-light-on-surface text-left" data-design-text-token="body-md">Dica: Escolha um horário tranquilo após o almoço.</p>
+      </div>
+    </article>
+
+    <!-- Bottom Explicit Navigation: Anterior / Próximo -->
+    <nav aria-label="Navegação entre dicas" class="grid grid-cols-2 gap-gutter-md">
+      <button id="prev-btn" type="button" disabled onclick="changeStory(-1)" class="inline-flex items-center justify-center gap-gutter-xs min-h-[56px] px-gutter-md py-gutter-md rounded bg-light-surface-container-lowest text-light-primary border-2 border-light-primary font-label text-label-lg opacity-50 cursor-not-allowed">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">arrow_back</span>
+        <span data-design-text-token="label-lg">Anterior</span>
+      </button>
+
+      <button id="next-btn" type="button" onclick="changeStory(1)" class="inline-flex items-center justify-center gap-gutter-xs min-h-[56px] px-gutter-md py-gutter-md rounded bg-light-primary text-light-on-primary border-2 border-light-primary font-label text-label-lg">
+        <span data-design-text-token="label-lg">Próximo</span>
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">arrow_forward</span>
+      </button>
+    </nav>
+
+  </main>
+
+  <script>
+    var currentStory = 1;
+    var totalStories = 3;
+
+    function changeStory(delta) {
+      var next = currentStory + delta;
+      if (next < 1 || next > totalStories) return;
+
+      document.getElementById('story-' + currentStory).setAttribute('hidden', '');
+      currentStory = next;
+      document.getElementById('story-' + currentStory).removeAttribute('hidden');
+      document.getElementById('story-counter').textContent = 'Dica ' + currentStory + ' de ' + totalStories;
+
+      var prevBtn = document.getElementById('prev-btn');
+      var nextBtn = document.getElementById('next-btn');
+
+      if (currentStory === 1) {
+        prevBtn.setAttribute('disabled', '');
+        prevBtn.classList.add('opacity-50', 'cursor-not-allowed');
+      } else {
+        prevBtn.removeAttribute('disabled');
+        prevBtn.classList.remove('opacity-50', 'cursor-not-allowed');
+      }
+
+      if (currentStory === totalStories) {
+        nextBtn.setAttribute('disabled', '');
+        nextBtn.classList.add('opacity-50', 'cursor-not-allowed');
+      } else {
+        nextBtn.removeAttribute('disabled');
+        nextBtn.classList.remove('opacity-50', 'cursor-not-allowed');
+      }
+    }
+
+    function toggleReadAloud(btnId, lblId) {
+      var lbl = document.getElementById(lblId);
+      var btn = document.getElementById(btnId);
+      if (lbl.textContent === 'Ouvir Texto') {
+        lbl.textContent = 'Lendo texto...';
+        btn.classList.remove('bg-accent-yellow', 'text-on-accent-yellow');
+        btn.classList.add('bg-light-secondary', 'text-light-on-secondary');
+      } else {
+        lbl.textContent = 'Ouvir Texto';
+        btn.classList.remove('bg-light-secondary', 'text-light-on-secondary');
+        btn.classList.add('bg-accent-yellow', 'text-on-accent-yellow');
+      }
+    }
+  </script>
+
+
+</body></html>

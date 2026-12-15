@@ -1,0 +1,6 @@
+{
+  "name": "Saúde Mais 60",
+  "description": "Aplicativo web de saúde e autonomia diária para pessoas 60+, com lembrete de remédios, agenda de consultas, dicas de saúde e lugares acessíveis salvos no navegador.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
